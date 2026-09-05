@@ -40,15 +40,4 @@
 - [ ] **6. Unit tests**
   - Automatically test statuses, invalid ranges, calibration, and edge cases.
 
-## First Project Readiness
-
-After completing the six remaining topics, begin a **Telemetry Monitor CLI** that can:
-
-- Add and list sensors
-- Search for sensors by name
-- Update and calibrate sensor values
-- Calculate status and deviation
-- Save and load data using JSON
-- Verify business logic with automated tests
-
 Advanced topics such as interfaces, generics, goroutines, channels, `select`, HTTP servers, and databases can be learned through later project versions.
